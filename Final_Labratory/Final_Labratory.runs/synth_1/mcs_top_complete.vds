@@ -1,0 +1,1071 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 21-sep-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Wed Dec  2 01:57:34 2026
+# Process ID         : 5300
+# Current directory  : C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.runs/synth_1
+# Command line       : vivado.exe -log mcs_top_complete.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source mcs_top_complete.tcl
+# Log file           : C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.runs/synth_1/mcs_top_complete.vds
+# Journal file       : C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.runs/synth_1\vivado.jou
+# Running On         : Main-Frame
+# Platform           : Windows 11
+# Operating System   : 26300
+# Processor Detail   : AMD Ryzen 7 7445HS w/ Radeon 740M Graphics     
+# CPU Frequency      : 3194 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 16357 MB
+# Swap memory        : 19327 MB
+# Total Virtual      : 35684 MB
+# Available Virtual  : 5415 MB
+#-----------------------------------------------------------
+source mcs_top_complete.tcl -notrace
+create_project: Time (s): cpu = 00:00:14 ; elapsed = 00:00:11 . Memory (MB): peak = 592.188 ; gain = 265.410
+Command: synth_design -top mcs_top_complete -part xc7a100tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Vivado_Synthesis' and/or device 'xc7a100t'
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: [Designutils 20-5008] Incremental synthesis strategy default
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 34432
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 1407.180 ; gain = 578.262
+---------------------------------------------------------------------------------
+INFO: [Synth 8-11241] undeclared symbol 'pcm_out', assumed default net type 'wire' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_adsr_core.sv:47]
+INFO: [Synth 8-11241] undeclared symbol 'slot_cs', assumed default net type 'wire' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_video_controller.sv:28]
+INFO: [Synth 8-11241] undeclared symbol 'q', assumed default net type 'wire' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/debounce_counter.sv:23]
+INFO: [Synth 8-11241] undeclared symbol 'rx_done_tick', assumed default net type 'wire' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/uart/uart.sv:31]
+INFO: [Synth 8-6157] synthesizing module 'mcs_top_complete' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/mcs_top_complete.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'mmcm_fpro' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.runs/synth_1/.Xil/Vivado-5300-Main-Frame/realtime/mmcm_fpro_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'mmcm_fpro' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.runs/synth_1/.Xil/Vivado-5300-Main-Frame/realtime/mmcm_fpro_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'microblaze_mcs_0' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.runs/synth_1/.Xil/Vivado-5300-Main-Frame/realtime/microblaze_mcs_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'microblaze_mcs_0' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.runs/synth_1/.Xil/Vivado-5300-Main-Frame/realtime/microblaze_mcs_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'chu_mcs_bridge' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_mcs_bridge.sv:1]
+	Parameter BRG_BASE bound to: -1073741824 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'chu_mcs_bridge' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_mcs_bridge.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'mmio_sys_sampler' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/mmio_sys_sampler.sv:4]
+	Parameter N_SW bound to: 16 - type: integer 
+	Parameter N_LED bound to: 16 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'chu_mmio_controller' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_mmio_controller.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'chu_mmio_controller' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_mmio_controller.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'chu_timer' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_timer.sv:9]
+INFO: [Synth 8-6155] done synthesizing module 'chu_timer' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_timer.sv:9]
+INFO: [Synth 8-6157] synthesizing module 'chu_uart' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/uart/chu_uart.sv:8]
+	Parameter FIFO_DEPTH_BIT bound to: 8 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'uart' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/uart/uart.sv:1]
+	Parameter DBIT bound to: 8 - type: integer 
+	Parameter SB_TICK bound to: 16 - type: integer 
+	Parameter FIFO_W bound to: 8 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'baud_gen' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/uart/baud_gen.sv:4]
+INFO: [Synth 8-6155] done synthesizing module 'baud_gen' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/uart/baud_gen.sv:4]
+INFO: [Synth 8-6157] synthesizing module 'uart_rx' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/uart/uart_rx.sv:2]
+	Parameter DBIT bound to: 8 - type: integer 
+	Parameter SB_TICK bound to: 16 - type: integer 
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/uart/uart_rx.sv:47]
+INFO: [Synth 8-6155] done synthesizing module 'uart_rx' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/uart/uart_rx.sv:2]
+INFO: [Synth 8-6157] synthesizing module 'uart_tx' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/uart/uart_tx.sv:2]
+	Parameter DBIT bound to: 8 - type: integer 
+	Parameter SB_TICK bound to: 16 - type: integer 
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/uart/uart_tx.sv:52]
+INFO: [Synth 8-6155] done synthesizing module 'uart_tx' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/uart/uart_tx.sv:2]
+INFO: [Synth 8-6157] synthesizing module 'fifo' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/fifo/fifo.sv:2]
+	Parameter DATA_WIDTH bound to: 8 - type: integer 
+	Parameter ADDR_WIDTH bound to: 8 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'fifo_ctrl' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/fifo/fifo_ctrl.sv:2]
+	Parameter ADDR_WIDTH bound to: 8 - type: integer 
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/fifo/fifo_ctrl.sv:49]
+INFO: [Synth 8-6155] done synthesizing module 'fifo_ctrl' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/fifo/fifo_ctrl.sv:2]
+INFO: [Synth 8-6157] synthesizing module 'reg_file' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/fifo/reg_file.sv:2]
+	Parameter DATA_WIDTH bound to: 8 - type: integer 
+	Parameter ADDR_WIDTH bound to: 8 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'reg_file' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/fifo/reg_file.sv:2]
+INFO: [Synth 8-6155] done synthesizing module 'fifo' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/fifo/fifo.sv:2]
+INFO: [Synth 8-6155] done synthesizing module 'uart' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/uart/uart.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'chu_uart' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/uart/chu_uart.sv:8]
+INFO: [Synth 8-6157] synthesizing module 'chu_gpo' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_gpo.sv:1]
+	Parameter W bound to: 16 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'chu_gpo' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_gpo.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'chu_gpi' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_gpi.sv:1]
+	Parameter W bound to: 16 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'chu_gpi' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_gpi.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'chu_xadc_core' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_xadc_core.sv:8]
+INFO: [Synth 8-6157] synthesizing module 'xadc_fpro' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/xadc_fpro.sv:49]
+INFO: [Synth 8-6157] synthesizing module 'XADC' [C:/AMDDesignTools/2026.1/Vivado/scripts/rt/data/unisim_comp.v:176540]
+	Parameter INIT_40 bound to: 16'b0000000000000000 
+	Parameter INIT_41 bound to: 16'b0010000110101111 
+	Parameter INIT_42 bound to: 16'b0000010000000000 
+	Parameter INIT_48 bound to: 16'b0000001100000000 
+	Parameter INIT_49 bound to: 16'b0000110000001100 
+	Parameter INIT_4A bound to: 16'b0000000000000000 
+	Parameter INIT_4B bound to: 16'b0000000000000000 
+	Parameter INIT_4C bound to: 16'b0000000000000000 
+	Parameter INIT_4D bound to: 16'b0000000000000000 
+	Parameter INIT_4E bound to: 16'b0000000000000000 
+	Parameter INIT_4F bound to: 16'b0000000000000000 
+	Parameter INIT_50 bound to: 16'b1011010111101101 
+	Parameter INIT_51 bound to: 16'b0101011111100100 
+	Parameter INIT_52 bound to: 16'b1010000101000111 
+	Parameter INIT_53 bound to: 16'b1100101000110011 
+	Parameter INIT_54 bound to: 16'b1010100100111010 
+	Parameter INIT_55 bound to: 16'b0101001011000110 
+	Parameter INIT_56 bound to: 16'b1001010101010101 
+	Parameter INIT_57 bound to: 16'b1010111001001110 
+	Parameter INIT_58 bound to: 16'b0101100110011001 
+	Parameter INIT_5C bound to: 16'b0101000100010001 
+	Parameter SIM_DEVICE bound to: 7SERIES - type: string 
+	Parameter SIM_MONITOR_FILE bound to: design.txt - type: string 
+INFO: [Synth 8-6155] done synthesizing module 'XADC' (0#1) [C:/AMDDesignTools/2026.1/Vivado/scripts/rt/data/unisim_comp.v:176540]
+INFO: [Synth 8-6155] done synthesizing module 'xadc_fpro' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/xadc_fpro.sv:49]
+INFO: [Synth 8-6155] done synthesizing module 'chu_xadc_core' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_xadc_core.sv:8]
+INFO: [Synth 8-6157] synthesizing module 'chu_io_pwm_core' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_io_pwm_core.sv:15]
+	Parameter W bound to: 8 - type: integer 
+	Parameter R bound to: 10 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'chu_io_pwm_core' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_io_pwm_core.sv:15]
+INFO: [Synth 8-6157] synthesizing module 'chu_debounce_core' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_debounce_core.sv:1]
+	Parameter W bound to: 5 - type: integer 
+	Parameter N bound to: 20 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'debounce_fsm' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/debounce_fsm.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'debounce_fsm' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/debounce_fsm.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'debounce_counter' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/debounce_counter.sv:1]
+	Parameter N bound to: 20 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'debounce_counter' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/debounce_counter.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'chu_debounce_core' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_debounce_core.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'chu_led_mux_core' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_led_mux_core.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'led_mux8' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/led_mux8.sv:1]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/led_mux8.sv:31]
+INFO: [Synth 8-6155] done synthesizing module 'led_mux8' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/led_mux8.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'chu_led_mux_core' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_led_mux_core.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'chu_spi_core' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_spi_core.sv:1]
+	Parameter S bound to: 1 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'spi' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/spi.sv:33]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/spi.sv:88]
+INFO: [Synth 8-6155] done synthesizing module 'spi' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/spi.sv:33]
+INFO: [Synth 8-6155] done synthesizing module 'chu_spi_core' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_spi_core.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'chu_i2c_core' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_i2c_core.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'i2c_master' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/i2c_master.sv:30]
+INFO: [Synth 8-6155] done synthesizing module 'i2c_master' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/i2c_master.sv:30]
+INFO: [Synth 8-6155] done synthesizing module 'chu_i2c_core' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_i2c_core.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'chu_ps2_core' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_ps2_core.sv:1]
+	Parameter W_SIZE bound to: 8 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'ps2_top' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/ps2_top.sv:1]
+	Parameter W_SIZE bound to: 8 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'ps2tx' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/ps2tx.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'ps2tx' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/ps2tx.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'ps2rx' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/ps2rx.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'ps2rx' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/ps2rx.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'ps2_top' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/ps2_top.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'chu_ps2_core' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_ps2_core.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'chu_ddfs_core' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_ddfs_core.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'ddfs' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/ddfs.sv:1]
+	Parameter PW bound to: 30 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'sin_rom' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/sin_rom.sv:1]
+INFO: [Synth 8-3876] $readmem data file 'sin_table.txt' is read successfully [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/sin_rom.sv:18]
+INFO: [Synth 8-6155] done synthesizing module 'sin_rom' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/sin_rom.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'ddfs' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/ddfs.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'ds_1bit_dac' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/ds_1bit_dac.sv:1]
+	Parameter W bound to: 16 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'ds_1bit_dac' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/ds_1bit_dac.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'chu_ddfs_core' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_ddfs_core.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'chu_adsr_core' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_adsr_core.sv:10]
+INFO: [Synth 8-6157] synthesizing module 'adsr' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/adsr.sv:19]
+INFO: [Synth 8-6155] done synthesizing module 'adsr' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/adsr.sv:19]
+INFO: [Synth 8-6155] done synthesizing module 'chu_adsr_core' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_adsr_core.sv:10]
+INFO: [Synth 8-6155] done synthesizing module 'mmio_sys_sampler' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/mmio_sys_sampler.sv:4]
+INFO: [Synth 8-6157] synthesizing module 'video_sys_daisy' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/video_sys_daisy.sv:20]
+	Parameter CD bound to: 12 - type: integer 
+	Parameter VRAM_DATA_WIDTH bound to: 9 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'frame_counter' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/frame_counter.sv:1]
+	Parameter HMAX bound to: 640 - type: integer 
+	Parameter VMAX bound to: 480 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'frame_counter' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/frame_counter.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'chu_video_controller' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_video_controller.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'chu_video_controller' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_video_controller.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'chu_frame_buffer_core' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_frame_buffer_core.sv:1]
+	Parameter CD bound to: 12 - type: integer 
+	Parameter DW bound to: 9 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'frame_src' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/frame_src.sv:1]
+	Parameter CD bound to: 12 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'vga_ram' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/ram320K.sv:8]
+	Parameter DW bound to: 9 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'sync_rw_port_ram' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/sync_rw_port_ram.sv:2]
+	Parameter ADDR_WIDTH bound to: 18 - type: integer 
+	Parameter DATA_WIDTH bound to: 9 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'sync_rw_port_ram' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/sync_rw_port_ram.sv:2]
+INFO: [Synth 8-6157] synthesizing module 'sync_rw_port_ram__parameterized0' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/sync_rw_port_ram.sv:2]
+	Parameter ADDR_WIDTH bound to: 16 - type: integer 
+	Parameter DATA_WIDTH bound to: 9 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'sync_rw_port_ram__parameterized0' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/sync_rw_port_ram.sv:2]
+INFO: [Synth 8-6155] done synthesizing module 'vga_ram' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/ram320K.sv:8]
+INFO: [Synth 8-6157] synthesizing module 'frame_palette_9' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/frame_palette.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'frame_palette_9' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/frame_palette.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'frame_src' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/frame_src.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'chu_frame_buffer_core' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_frame_buffer_core.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'chu_vga_bar_core' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_vga_bar_core.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'bar_src' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/bar_src.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'bar_src' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/bar_src.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'chu_vga_bar_core' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_vga_bar_core.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'chu_rgb2gray_core' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_rgb2gray_core .sv:1]
+INFO: [Synth 8-6157] synthesizing module 'rgb2gray' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/rgb2gray.sv:6]
+INFO: [Synth 8-6155] done synthesizing module 'rgb2gray' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/rgb2gray.sv:6]
+INFO: [Synth 8-6155] done synthesizing module 'chu_rgb2gray_core' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_rgb2gray_core .sv:1]
+INFO: [Synth 8-6157] synthesizing module 'chu_vga_dummy_core' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_vga_dummy_core.sv:2]
+INFO: [Synth 8-6155] done synthesizing module 'chu_vga_dummy_core' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_vga_dummy_core.sv:2]
+INFO: [Synth 8-6157] synthesizing module 'chu_vga_dial_core' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/Files/chu_vga_dial_core.sv:1]
+	Parameter CD bound to: 12 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'dial_src' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/Files/dial_src.sv:1]
+	Parameter CD bound to: 12 - type: integer 
+	Parameter RADIUS bound to: 64 - type: integer 
+	Parameter RING_WIDTH bound to: 3 - type: integer 
+	Parameter STICK_LENGTH bound to: 58 - type: integer 
+	Parameter STICK_HALF_WIDTH bound to: 2 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'dial_trig_lut' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/Files/dial_trig_lut.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'dial_trig_lut' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/Files/dial_trig_lut.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'dial_src' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/Files/dial_src.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'chu_vga_dial_core' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/Files/chu_vga_dial_core.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'chu_vga_sprite_ghost_core' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_vga_sprite_ghost_core.sv:1]
+	Parameter CD bound to: 12 - type: integer 
+	Parameter ADDR_WIDTH bound to: 10 - type: integer 
+	Parameter KEY_COLOR bound to: 0 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'ghost_src' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/ghost_src.sv:1]
+	Parameter CD bound to: 12 - type: integer 
+	Parameter KEY_COLOR bound to: 0 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'ghost_ram_lut' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/ghost_ram.sv:1]
+	Parameter ADDR_WIDTH bound to: 10 - type: integer 
+	Parameter DATA_WIDTH bound to: 2 - type: integer 
+INFO: [Synth 8-3876] $readmem data file 'ghost_bitmap.txt' is read successfully [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/ghost_ram.sv:21]
+INFO: [Synth 8-6155] done synthesizing module 'ghost_ram_lut' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/ghost_ram.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'ghost_src' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/ghost_src.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'chu_vga_sprite_ghost_core' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_vga_sprite_ghost_core.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'chu_vga_osd_core' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_vga_osd_core.sv:1]
+	Parameter CD bound to: 12 - type: integer 
+	Parameter KEY_COLOR bound to: 0 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'osd_src' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/osd_src.sv:1]
+	Parameter CD bound to: 12 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'font_rom' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/font_rom.sv:1]
+INFO: [Synth 8-3876] $readmem data file 'font.txt' is read successfully [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/font_rom.sv:18]
+INFO: [Synth 8-6155] done synthesizing module 'font_rom' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/font_rom.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'sync_rw_port_ram__parameterized1' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/sync_rw_port_ram.sv:2]
+	Parameter ADDR_WIDTH bound to: 12 - type: integer 
+	Parameter DATA_WIDTH bound to: 8 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'sync_rw_port_ram__parameterized1' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/sync_rw_port_ram.sv:2]
+INFO: [Synth 8-6155] done synthesizing module 'osd_src' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/osd_src.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'chu_vga_osd_core' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_vga_osd_core.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'chu_vga_sprite_mouse_core' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_vga_sprite_mouse_core.sv:1]
+	Parameter CD bound to: 12 - type: integer 
+	Parameter ADDR_WIDTH bound to: 10 - type: integer 
+	Parameter KEY_COLOR bound to: 0 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'mouse_src' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/mouse_src.sv:1]
+	Parameter CD bound to: 12 - type: integer 
+	Parameter KEY_COLOR bound to: 0 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'mouse_ram_lut' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/moue_ram.sv:1]
+	Parameter DATA_WIDTH bound to: 12 - type: integer 
+	Parameter ADDR_WIDTH bound to: 10 - type: integer 
+INFO: [Synth 8-3876] $readmem data file 'mouse_pointer.txt' is read successfully [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/moue_ram.sv:21]
+INFO: [Synth 8-6155] done synthesizing module 'mouse_ram_lut' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/moue_ram.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'mouse_src' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/mouse_src.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'chu_vga_sprite_mouse_core' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_vga_sprite_mouse_core.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'chu_vga_sync_core' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_vga_sync_core.sv:1]
+	Parameter CD bound to: 12 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'line_buffer' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/line_buffer.sv:11]
+	Parameter CD bound to: 12 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'bram_fifo_fpro' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/bram_fifo_fpro.sv:44]
+	Parameter DW bound to: 13 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'xil_internal_svlib_FIFO_DUALCLOCK_MACRO' [C:/AMDDesignTools/2026.1/Vivado/data/verilog/src/unimacro/FIFO_DUALCLOCK_MACRO.v:25]
+	Parameter ALMOST_EMPTY_OFFSET bound to: 9'b010000000 
+	Parameter ALMOST_FULL_OFFSET bound to: 9'b010000000 
+	Parameter DATA_WIDTH bound to: 13 - type: integer 
+	Parameter DEVICE bound to: 7SERIES - type: string 
+	Parameter FIFO_SIZE bound to: 18Kb - type: string 
+	Parameter FIRST_WORD_FALL_THROUGH bound to: TRUE - type: string 
+INFO: [Synth 8-6157] synthesizing module 'FIFO18E1' [C:/AMDDesignTools/2026.1/Vivado/scripts/rt/data/unisim_comp.v:49799]
+	Parameter ALMOST_EMPTY_OFFSET bound to: 9'b010000000 
+	Parameter ALMOST_FULL_OFFSET bound to: 9'b010000000 
+	Parameter DATA_WIDTH bound to: 18 - type: integer 
+	Parameter DO_REG bound to: 1 - type: integer 
+	Parameter EN_SYN bound to: FALSE - type: string 
+	Parameter FIFO_MODE bound to: FIFO18 - type: string 
+	Parameter FIRST_WORD_FALL_THROUGH bound to: TRUE - type: string 
+	Parameter INIT bound to: 36'b000000000000000000000000000000000000 
+	Parameter SIM_DEVICE bound to: 7SERIES - type: string 
+	Parameter SRVAL bound to: 36'b000000000000000000000000000000000000 
+INFO: [Synth 8-6155] done synthesizing module 'FIFO18E1' (0#1) [C:/AMDDesignTools/2026.1/Vivado/scripts/rt/data/unisim_comp.v:49799]
+INFO: [Synth 8-6155] done synthesizing module 'xil_internal_svlib_FIFO_DUALCLOCK_MACRO' (0#1) [C:/AMDDesignTools/2026.1/Vivado/data/verilog/src/unimacro/FIFO_DUALCLOCK_MACRO.v:25]
+INFO: [Synth 8-6155] done synthesizing module 'bram_fifo_fpro' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/bram_fifo_fpro.sv:44]
+INFO: [Synth 8-6155] done synthesizing module 'line_buffer' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/line_buffer.sv:11]
+INFO: [Synth 8-6157] synthesizing module 'vga_sync' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/vga_sync.sv:8]
+	Parameter CD bound to: 12 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'frame_counter__parameterized0' [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/frame_counter.sv:1]
+	Parameter HMAX bound to: 800 - type: integer 
+	Parameter VMAX bound to: 525 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'frame_counter__parameterized0' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/frame_counter.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'vga_sync' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/vga_sync.sv:8]
+INFO: [Synth 8-6155] done synthesizing module 'chu_vga_sync_core' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/chu_vga_sync_core.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'video_sys_daisy' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/video_sys_daisy.sv:20]
+INFO: [Synth 8-6155] done synthesizing module 'mcs_top_complete' (0#1) [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/sources_1/imports/HDL/mcs_top_complete.sv:3]
+WARNING: [Synth 8-3917] design mcs_top_complete has port audio_on driven by constant 1
+WARNING: [Synth 8-3917] design mcs_top_complete has port ja_btm[10] driven by constant 0
+WARNING: [Synth 8-3917] design mcs_top_complete has port ja_btm[9] driven by constant 0
+WARNING: [Synth 8-3917] design mcs_top_complete has port ja_btm[8] driven by constant 0
+WARNING: [Synth 8-3917] design mcs_top_complete has port ja_btm[7] driven by constant 0
+WARNING: [Synth 8-7129] Port vga_si_valid in module vga_sync is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cs in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port write in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[13] in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[12] in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[11] in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[10] in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[9] in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[8] in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[7] in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[6] in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[5] in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[4] in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[3] in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[2] in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[1] in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[0] in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[31] in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[30] in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[29] in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[28] in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[27] in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[26] in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[25] in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[24] in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[23] in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[22] in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[21] in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[20] in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[19] in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[18] in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[17] in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[16] in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[15] in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[14] in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[13] in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[12] in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[11] in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[10] in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[9] in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[8] in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[7] in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[6] in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[5] in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[4] in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[3] in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[2] in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[1] in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[0] in module chu_vga_sync_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[12] in module chu_vga_sprite_mouse_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[11] in module chu_vga_sprite_mouse_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[10] in module chu_vga_sprite_mouse_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[31] in module chu_vga_sprite_mouse_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[30] in module chu_vga_sprite_mouse_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[29] in module chu_vga_sprite_mouse_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[28] in module chu_vga_sprite_mouse_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[27] in module chu_vga_sprite_mouse_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[26] in module chu_vga_sprite_mouse_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[25] in module chu_vga_sprite_mouse_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[24] in module chu_vga_sprite_mouse_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[23] in module chu_vga_sprite_mouse_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[22] in module chu_vga_sprite_mouse_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[21] in module chu_vga_sprite_mouse_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[20] in module chu_vga_sprite_mouse_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[19] in module chu_vga_sprite_mouse_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[18] in module chu_vga_sprite_mouse_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[17] in module chu_vga_sprite_mouse_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[16] in module chu_vga_sprite_mouse_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[15] in module chu_vga_sprite_mouse_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[14] in module chu_vga_sprite_mouse_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[13] in module chu_vga_sprite_mouse_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[12] in module chu_vga_sprite_mouse_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port x[10] in module osd_src is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y[10] in module osd_src is either unconnected or has no load
+WARNING: [Synth 8-7129] Port y[9] in module osd_src is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[12] in module chu_vga_osd_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[31] in module chu_vga_osd_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[30] in module chu_vga_osd_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[29] in module chu_vga_osd_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[28] in module chu_vga_osd_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[27] in module chu_vga_osd_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[26] in module chu_vga_osd_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[25] in module chu_vga_osd_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[24] in module chu_vga_osd_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[23] in module chu_vga_osd_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[22] in module chu_vga_osd_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[21] in module chu_vga_osd_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[20] in module chu_vga_osd_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[19] in module chu_vga_osd_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[18] in module chu_vga_osd_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[17] in module chu_vga_osd_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[16] in module chu_vga_osd_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[15] in module chu_vga_osd_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[14] in module chu_vga_osd_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[13] in module chu_vga_osd_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[12] in module chu_vga_osd_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[12] in module chu_vga_sprite_ghost_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[11] in module chu_vga_sprite_ghost_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[10] in module chu_vga_sprite_ghost_core is either unconnected or has no load
+WARNING: [Synth 8-7129] Port wr_data[31] in module chu_vga_sprite_ghost_core is either unconnected or has no load
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 1564.785 ; gain = 735.867
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:14 ; elapsed = 00:00:16 . Memory (MB): peak = 1564.785 ; gain = 735.867
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:14 ; elapsed = 00:00:17 . Memory (MB): peak = 1564.785 ; gain = 735.867
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.060 . Memory (MB): peak = 1564.785 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 2 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [c:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.gen/sources_1/ip/microblaze_mcs_0/microblaze_mcs_0/microblaze_mcs_0_in_context.xdc] for cell 'cpu_unit'
+Finished Parsing XDC File [c:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.gen/sources_1/ip/microblaze_mcs_0/microblaze_mcs_0/microblaze_mcs_0_in_context.xdc] for cell 'cpu_unit'
+Parsing XDC File [c:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.gen/sources_1/ip/mmcm_fpro/mmcm_fpro/mmcm_fpro_in_context.xdc] for cell 'clk_mmcm_unit'
+Finished Parsing XDC File [c:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.gen/sources_1/ip/mmcm_fpro/mmcm_fpro/mmcm_fpro_in_context.xdc] for cell 'clk_mmcm_unit'
+Parsing XDC File [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/constrs_1/imports/M15 to M18 - Complete System/Nexys4_DDR_chu.xdc]
+WARNING: [Vivado 12-584] No ports matched 'sd_reset'. [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/constrs_1/imports/M15 to M18 - Complete System/Nexys4_DDR_chu.xdc:174]
+WARNING: [Vivado 12-584] No ports matched 'sd_sclk'. [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/constrs_1/imports/M15 to M18 - Complete System/Nexys4_DDR_chu.xdc:175]
+WARNING: [Vivado 12-584] No ports matched 'sd_mosi'. [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/constrs_1/imports/M15 to M18 - Complete System/Nexys4_DDR_chu.xdc:176]
+WARNING: [Vivado 12-584] No ports matched 'sd_miso'. [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/constrs_1/imports/M15 to M18 - Complete System/Nexys4_DDR_chu.xdc:177]
+WARNING: [Vivado 12-584] No ports matched 'sd_ss_n'. [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/constrs_1/imports/M15 to M18 - Complete System/Nexys4_DDR_chu.xdc:180]
+WARNING: [Vivado 12-584] No ports matched 'jb_top[1]'. [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/constrs_1/imports/M15 to M18 - Complete System/Nexys4_DDR_chu.xdc:237]
+WARNING: [Vivado 12-584] No ports matched 'jb_top[2]'. [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/constrs_1/imports/M15 to M18 - Complete System/Nexys4_DDR_chu.xdc:238]
+WARNING: [Vivado 12-584] No ports matched 'jb_top[3]'. [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/constrs_1/imports/M15 to M18 - Complete System/Nexys4_DDR_chu.xdc:239]
+WARNING: [Vivado 12-584] No ports matched 'jb_top[4]'. [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/constrs_1/imports/M15 to M18 - Complete System/Nexys4_DDR_chu.xdc:240]
+WARNING: [Vivado 12-584] No ports matched 'jb_btm[7]'. [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/constrs_1/imports/M15 to M18 - Complete System/Nexys4_DDR_chu.xdc:241]
+WARNING: [Vivado 12-584] No ports matched 'jb_btm[8]'. [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/constrs_1/imports/M15 to M18 - Complete System/Nexys4_DDR_chu.xdc:242]
+WARNING: [Vivado 12-584] No ports matched 'jb_btm[9]'. [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/constrs_1/imports/M15 to M18 - Complete System/Nexys4_DDR_chu.xdc:243]
+WARNING: [Vivado 12-584] No ports matched 'jb_btm[10]'. [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/constrs_1/imports/M15 to M18 - Complete System/Nexys4_DDR_chu.xdc:244]
+WARNING: [Vivado 12-584] No ports matched 'jc_top[1]'. [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/constrs_1/imports/M15 to M18 - Complete System/Nexys4_DDR_chu.xdc:251]
+WARNING: [Vivado 12-584] No ports matched 'jc_top[2]'. [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/constrs_1/imports/M15 to M18 - Complete System/Nexys4_DDR_chu.xdc:252]
+WARNING: [Vivado 12-584] No ports matched 'jc_top[3]'. [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/constrs_1/imports/M15 to M18 - Complete System/Nexys4_DDR_chu.xdc:253]
+WARNING: [Vivado 12-584] No ports matched 'jc_top[4]'. [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/constrs_1/imports/M15 to M18 - Complete System/Nexys4_DDR_chu.xdc:254]
+WARNING: [Vivado 12-584] No ports matched 'jc_btm[7]'. [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/constrs_1/imports/M15 to M18 - Complete System/Nexys4_DDR_chu.xdc:255]
+WARNING: [Vivado 12-584] No ports matched 'jc_btm[8]'. [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/constrs_1/imports/M15 to M18 - Complete System/Nexys4_DDR_chu.xdc:256]
+WARNING: [Vivado 12-584] No ports matched 'jc_btm[9]'. [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/constrs_1/imports/M15 to M18 - Complete System/Nexys4_DDR_chu.xdc:257]
+WARNING: [Vivado 12-584] No ports matched 'jc_btm[10]'. [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/constrs_1/imports/M15 to M18 - Complete System/Nexys4_DDR_chu.xdc:258]
+WARNING: [Vivado 12-584] No ports matched 'jd_top[1]'. [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/constrs_1/imports/M15 to M18 - Complete System/Nexys4_DDR_chu.xdc:266]
+WARNING: [Vivado 12-584] No ports matched 'jd_top[2]'. [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/constrs_1/imports/M15 to M18 - Complete System/Nexys4_DDR_chu.xdc:267]
+WARNING: [Vivado 12-584] No ports matched 'jd_top[3]'. [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/constrs_1/imports/M15 to M18 - Complete System/Nexys4_DDR_chu.xdc:268]
+WARNING: [Vivado 12-584] No ports matched 'jd_top[4]'. [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/constrs_1/imports/M15 to M18 - Complete System/Nexys4_DDR_chu.xdc:269]
+WARNING: [Vivado 12-584] No ports matched 'jd_btm[7]'. [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/constrs_1/imports/M15 to M18 - Complete System/Nexys4_DDR_chu.xdc:270]
+WARNING: [Vivado 12-584] No ports matched 'jd_btm[8]'. [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/constrs_1/imports/M15 to M18 - Complete System/Nexys4_DDR_chu.xdc:271]
+WARNING: [Vivado 12-584] No ports matched 'jd_btm[9]'. [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/constrs_1/imports/M15 to M18 - Complete System/Nexys4_DDR_chu.xdc:272]
+WARNING: [Vivado 12-584] No ports matched 'jd_btm[10]'. [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/constrs_1/imports/M15 to M18 - Complete System/Nexys4_DDR_chu.xdc:273]
+Finished Parsing XDC File [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/constrs_1/imports/M15 to M18 - Complete System/Nexys4_DDR_chu.xdc]
+WARNING: [Project 1-498] One or more constraints failed evaluation while reading constraint file [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/constrs_1/imports/M15 to M18 - Complete System/Nexys4_DDR_chu.xdc] and the design contains unresolved black boxes. These constraints will be read post-synthesis (as long as their source constraint file is marked as used_in_implementation) and should be applied correctly then. You should review the constraints listed in the file [.Xil/mcs_top_complete_propImpl.xdc] and check the run log file to verify that these constraints were correctly applied.
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.srcs/constrs_1/imports/M15 to M18 - Complete System/Nexys4_DDR_chu.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/mcs_top_complete_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/mcs_top_complete_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 1608.254 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.104 . Memory (MB): peak = 1609.641 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:30 ; elapsed = 00:00:34 . Memory (MB): peak = 1609.641 ; gain = 780.723
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:30 ; elapsed = 00:00:34 . Memory (MB): peak = 1609.641 ; gain = 780.723
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:30 ; elapsed = 00:00:34 . Memory (MB): peak = 1609.641 ; gain = 780.723
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg_reg' in module 'uart_rx'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg_reg' in module 'uart_tx'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg_reg' in module 'debounce_fsm'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg_reg' in module 'spi'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg_reg' in module 'i2c_master'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg_reg' in module 'ps2tx'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg_reg' in module 'ps2rx'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg_reg' in module 'adsr'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg_reg' in module 'vga_sync'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    idle |                               00 | 00000000000000000000000000000000
+                   start |                               01 | 00000000000000000000000000000001
+                    data |                               10 | 00000000000000000000000000000010
+                    stop |                               11 | 00000000000000000000000000000011
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg_reg' using encoding 'sequential' in module 'uart_rx'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    idle |                               00 | 00000000000000000000000000000000
+                   start |                               01 | 00000000000000000000000000000001
+                    data |                               10 | 00000000000000000000000000000010
+                    stop |                               11 | 00000000000000000000000000000011
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg_reg' using encoding 'sequential' in module 'uart_tx'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    zero |                              000 | 00000000000000000000000000000000
+                 wait1_1 |                              001 | 00000000000000000000000000000001
+                 wait1_2 |                              010 | 00000000000000000000000000000010
+                 wait1_3 |                              011 | 00000000000000000000000000000011
+                     one |                              100 | 00000000000000000000000000000100
+                 wait0_1 |                              101 | 00000000000000000000000000000101
+                 wait0_2 |                              110 | 00000000000000000000000000000110
+                 wait0_3 |                              111 | 00000000000000000000000000000111
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg_reg' using encoding 'sequential' in module 'debounce_fsm'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    idle |                               00 | 00000000000000000000000000000000
+              cpha_delay |                               01 | 00000000000000000000000000000001
+                      p0 |                               10 | 00000000000000000000000000000010
+                      p1 |                               11 | 00000000000000000000000000000011
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg_reg' using encoding 'sequential' in module 'spi'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    idle |                             0000 | 00000000000000000000000000000000
+                  start1 |                             0001 | 00000000000000000000000000000010
+                  start2 |                             0010 | 00000000000000000000000000000011
+                    hold |                             0011 | 00000000000000000000000000000001
+                 restart |                             0100 | 00000000000000000000000000001001
+                   stop1 |                             0101 | 00000000000000000000000000001010
+                  iSTATE |                             0110 | 00000000000000000000000000001011
+*
+                   data1 |                             0111 | 00000000000000000000000000000100
+                   data2 |                             1000 | 00000000000000000000000000000101
+                   data3 |                             1001 | 00000000000000000000000000000110
+                   data4 |                             1010 | 00000000000000000000000000000111
+                data_end |                             1011 | 00000000000000000000000000001000
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg_reg' using encoding 'sequential' in module 'i2c_master'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    idle |                           000001 | 00000000000000000000000000000000
+                   waitr |                           000010 | 00000000000000000000000000000001
+                     rts |                           000100 | 00000000000000000000000000000010
+                   start |                           001000 | 00000000000000000000000000000011
+                    data |                           010000 | 00000000000000000000000000000100
+                  iSTATE |                           100000 | 00000000000000000000000000000101
+*
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg_reg' using encoding 'one-hot' in module 'ps2tx'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    idle |                              001 | 00000000000000000000000000000000
+                     dps |                              010 | 00000000000000000000000000000001
+                  iSTATE |                              100 | 00000000000000000000000000000010
+*
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg_reg' using encoding 'one-hot' in module 'ps2rx'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    idle |                           000001 | 00000000000000000000000000000000
+                  launch |                           000010 | 00000000000000000000000000000001
+                  attack |                           000100 | 00000000000000000000000000000010
+                   decay |                           001000 | 00000000000000000000000000000011
+                 sustain |                           010000 | 00000000000000000000000000000100
+                  iSTATE |                           100000 | 00000000000000000000000000000101
+*
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg_reg' using encoding 'one-hot' in module 'adsr'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+              frame_sync |                                0 | 00000000000000000000000000000000
+                  iSTATE |                                1 | 00000000000000000000000000000001
+*
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg_reg' using encoding 'sequential' in module 'vga_sync'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:32 ; elapsed = 00:00:37 . Memory (MB): peak = 1609.641 ; gain = 780.723
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   48 Bit       Adders := 1     
+	   3 Input   32 Bit       Adders := 2     
+	   2 Input   32 Bit       Adders := 2     
+	   3 Input   30 Bit       Adders := 1     
+	   2 Input   30 Bit       Adders := 1     
+	   3 Input   19 Bit       Adders := 1     
+	   3 Input   17 Bit       Adders := 1     
+	   2 Input   16 Bit       Adders := 2     
+	   2 Input   13 Bit       Adders := 1     
+	   3 Input   12 Bit       Adders := 6     
+	   2 Input   11 Bit       Adders := 5     
+	   2 Input   10 Bit       Adders := 1     
+	   2 Input    8 Bit       Adders := 12    
+	   2 Input    4 Bit       Adders := 6     
+	   2 Input    3 Bit       Adders := 3     
+	   2 Input    2 Bit       Adders := 1     
++---XORs : 
+	                8 Bit    Wide XORs := 1     
++---Registers : 
+	               48 Bit    Registers := 1     
+	               32 Bit    Registers := 10    
+	               30 Bit    Registers := 5     
+	               28 Bit    Registers := 2     
+	               24 Bit    Registers := 1     
+	               18 Bit    Registers := 1     
+	               17 Bit    Registers := 1     
+	               16 Bit    Registers := 15    
+	               13 Bit    Registers := 1     
+	               12 Bit    Registers := 12    
+	               11 Bit    Registers := 22    
+	               10 Bit    Registers := 1     
+	                9 Bit    Registers := 6     
+	                8 Bit    Registers := 16    
+	                5 Bit    Registers := 2     
+	                4 Bit    Registers := 7     
+	                3 Bit    Registers := 7     
+	                2 Bit    Registers := 2     
+	                1 Bit    Registers := 28    
++---RAMs : 
+	            2304K Bit	(262144 X 9 bit)          RAMs := 1     
+	             576K Bit	(65536 X 9 bit)          RAMs := 1     
+	              32K Bit	(4096 X 8 bit)          RAMs := 1     
+	              12K Bit	(1024 X 12 bit)          RAMs := 1     
+	               2K Bit	(1024 X 2 bit)          RAMs := 1     
++---ROMs : 
+	                    ROMs := 4     
++---Muxes : 
+	   2 Input   64 Bit        Muxes := 1     
+	   2 Input   48 Bit        Muxes := 1     
+	   2 Input   32 Bit        Muxes := 10    
+	   4 Input   32 Bit        Muxes := 2     
+	   6 Input   32 Bit        Muxes := 2     
+	   2 Input   30 Bit        Muxes := 2     
+	   4 Input   16 Bit        Muxes := 1     
+	   2 Input   16 Bit        Muxes := 3     
+	  12 Input   16 Bit        Muxes := 1     
+	   6 Input   13 Bit        Muxes := 1     
+	   2 Input   12 Bit        Muxes := 15    
+	   7 Input   12 Bit        Muxes := 1     
+	   2 Input   11 Bit        Muxes := 5     
+	  12 Input    9 Bit        Muxes := 1     
+	   6 Input    9 Bit        Muxes := 1     
+	   2 Input    9 Bit        Muxes := 1     
+	   4 Input    8 Bit        Muxes := 2     
+	   8 Input    8 Bit        Muxes := 1     
+	   2 Input    8 Bit        Muxes := 1     
+	   6 Input    6 Bit        Muxes := 2     
+	   2 Input    6 Bit        Muxes := 4     
+	   2 Input    5 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 10    
+	   4 Input    4 Bit        Muxes := 2     
+	  12 Input    4 Bit        Muxes := 2     
+	   3 Input    4 Bit        Muxes := 2     
+	   6 Input    4 Bit        Muxes := 1     
+	   7 Input    4 Bit        Muxes := 3     
+	   4 Input    3 Bit        Muxes := 3     
+	   8 Input    3 Bit        Muxes := 5     
+	   2 Input    3 Bit        Muxes := 33    
+	   3 Input    3 Bit        Muxes := 1     
+	   4 Input    2 Bit        Muxes := 3     
+	   2 Input    2 Bit        Muxes := 7     
+	   2 Input    1 Bit        Muxes := 57    
+	   4 Input    1 Bit        Muxes := 34    
+	   8 Input    1 Bit        Muxes := 5     
+	   3 Input    1 Bit        Muxes := 5     
+	  12 Input    1 Bit        Muxes := 9     
+	   6 Input    1 Bit        Muxes := 11    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+DSP Report: Generating DSP ddfs_unit/modu, operation Mode is: A*B2.
+DSP Report: register ddfs_unit/rom_unit/data_reg_reg is absorbed into DSP ddfs_unit/modu.
+DSP Report: operator ddfs_unit/modu is absorbed into DSP ddfs_unit/modu.
+DSP Report: Generating DSP dial_src_unit/dx_sq_reg_reg, operation Mode is: (A*B)'.
+DSP Report: register dial_src_unit/dx_sq_reg_reg is absorbed into DSP dial_src_unit/dx_sq_reg_reg.
+DSP Report: operator dial_src_unit/dx_sq_reg0 is absorbed into DSP dial_src_unit/dx_sq_reg_reg.
+DSP Report: Generating DSP dial_src_unit/dist_sq, operation Mode is: PCIN+(A*B)'.
+DSP Report: register dial_src_unit/dy_sq_reg_reg is absorbed into DSP dial_src_unit/dist_sq.
+DSP Report: operator dial_src_unit/dist_sq is absorbed into DSP dial_src_unit/dist_sq.
+DSP Report: operator dial_src_unit/dy_sq_reg0 is absorbed into DSP dial_src_unit/dist_sq.
+DSP Report: Generating DSP dial_src_unit/dx_cos_reg_reg, operation Mode is: (A2*B)'.
+DSP Report: register dial_src_unit/trig_unit/cos_q14_reg is absorbed into DSP dial_src_unit/dx_cos_reg_reg.
+DSP Report: register dial_src_unit/dx_cos_reg_reg is absorbed into DSP dial_src_unit/dx_cos_reg_reg.
+DSP Report: operator dial_src_unit/dx_cos_reg0 is absorbed into DSP dial_src_unit/dx_cos_reg_reg.
+DSP Report: Generating DSP dial_src_unit/along, operation Mode is: PCIN+(A2*B)'.
+DSP Report: register dial_src_unit/trig_unit/sin_q14_reg is absorbed into DSP dial_src_unit/along.
+DSP Report: register dial_src_unit/dy_sin_reg_reg is absorbed into DSP dial_src_unit/along.
+DSP Report: operator dial_src_unit/along is absorbed into DSP dial_src_unit/along.
+DSP Report: operator dial_src_unit/dy_sin_reg0 is absorbed into DSP dial_src_unit/along.
+DSP Report: Generating DSP dial_src_unit/dy_cos_reg_reg, operation Mode is: (A2*B)'.
+DSP Report: register dial_src_unit/trig_unit/cos_q14_reg is absorbed into DSP dial_src_unit/dy_cos_reg_reg.
+DSP Report: register dial_src_unit/dy_cos_reg_reg is absorbed into DSP dial_src_unit/dy_cos_reg_reg.
+DSP Report: operator dial_src_unit/dy_cos_reg0 is absorbed into DSP dial_src_unit/dy_cos_reg_reg.
+DSP Report: Generating DSP dial_src_unit/across, operation Mode is: PCIN-(A2*B)'.
+DSP Report: register dial_src_unit/trig_unit/sin_q14_reg is absorbed into DSP dial_src_unit/across.
+DSP Report: register dial_src_unit/dx_sin_reg_reg is absorbed into DSP dial_src_unit/across.
+DSP Report: operator dial_src_unit/across is absorbed into DSP dial_src_unit/across.
+DSP Report: operator dial_src_unit/dx_sin_reg0 is absorbed into DSP dial_src_unit/across.
+WARNING: [Synth 8-3917] design mcs_top_complete has port audio_on driven by constant 1
+WARNING: [Synth 8-3917] design mcs_top_complete has port ja_btm[10] driven by constant 0
+WARNING: [Synth 8-3917] design mcs_top_complete has port ja_btm[9] driven by constant 0
+WARNING: [Synth 8-3917] design mcs_top_complete has port ja_btm[8] driven by constant 0
+WARNING: [Synth 8-3917] design mcs_top_complete has port ja_btm[7] driven by constant 0
+WARNING: [Synth 8-3332] Sequential element (ps2_unit/ps2_tx_unit/FSM_onehot_state_reg_reg[5]) is unused and will be removed from module chu_ps2_core.
+WARNING: [Synth 8-3332] Sequential element (ps2_unit/ps2_rx_unit/FSM_onehot_state_reg_reg[2]) is unused and will be removed from module chu_ps2_core.
+WARNING: [Synth 8-3332] Sequential element (ddfs_unit/pcm_reg_reg__15) is unused and will be removed from module chu_ddfs_core.
+WARNING: [Synth 8-3332] Sequential element (ddfs_unit/pcm_reg_reg__16) is unused and will be removed from module chu_ddfs_core.
+WARNING: [Synth 8-3332] Sequential element (ddfs_unit/pcm_reg_reg__17) is unused and will be removed from module chu_ddfs_core.
+WARNING: [Synth 8-3332] Sequential element (ddfs_unit/pcm_reg_reg__18) is unused and will be removed from module chu_ddfs_core.
+WARNING: [Synth 8-3332] Sequential element (ddfs_unit/pcm_reg_reg__19) is unused and will be removed from module chu_ddfs_core.
+WARNING: [Synth 8-3332] Sequential element (ddfs_unit/pcm_reg_reg__20) is unused and will be removed from module chu_ddfs_core.
+WARNING: [Synth 8-3332] Sequential element (ddfs_unit/pcm_reg_reg__21) is unused and will be removed from module chu_ddfs_core.
+WARNING: [Synth 8-3332] Sequential element (ddfs_unit/pcm_reg_reg__22) is unused and will be removed from module chu_ddfs_core.
+WARNING: [Synth 8-3332] Sequential element (ddfs_unit/pcm_reg_reg__23) is unused and will be removed from module chu_ddfs_core.
+WARNING: [Synth 8-3332] Sequential element (ddfs_unit/pcm_reg_reg__24) is unused and will be removed from module chu_ddfs_core.
+WARNING: [Synth 8-3332] Sequential element (ddfs_unit/pcm_reg_reg__25) is unused and will be removed from module chu_ddfs_core.
+WARNING: [Synth 8-3332] Sequential element (ddfs_unit/pcm_reg_reg__26) is unused and will be removed from module chu_ddfs_core.
+WARNING: [Synth 8-3332] Sequential element (ddfs_unit/pcm_reg_reg__27) is unused and will be removed from module chu_ddfs_core.
+WARNING: [Synth 8-3332] Sequential element (ddfs_unit/pcm_reg_reg__28) is unused and will be removed from module chu_ddfs_core.
+WARNING: [Synth 8-3332] Sequential element (adsr_unit/FSM_onehot_state_reg_reg[5]) is unused and will be removed from module chu_adsr_core.
+WARNING: [Synth 8-3332] Sequential element (video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_mux_sel_a_pos_1) is unused and will be removed from module mcs_top_complete.
+WARNING: [Synth 8-3332] Sequential element (video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_mux_sel_a_pos_1__0) is unused and will be removed from module mcs_top_complete.
+WARNING: [Synth 8-3332] Sequential element (video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_mux_sel_a_pos_1__1) is unused and will be removed from module mcs_top_complete.
+WARNING: [Synth 8-3332] Sequential element (video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_mux_sel_a_pos_1__2) is unused and will be removed from module mcs_top_complete.
+WARNING: [Synth 8-3332] Sequential element (video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_mux_sel_a_pos_1__3) is unused and will be removed from module mcs_top_complete.
+WARNING: [Synth 8-3332] Sequential element (video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_mux_sel_a_pos_1__4) is unused and will be removed from module mcs_top_complete.
+WARNING: [Synth 8-3332] Sequential element (video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_mux_sel_a_pos_1__5) is unused and will be removed from module mcs_top_complete.
+WARNING: [Synth 8-3332] Sequential element (video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_mux_sel_a_pos_1__6) is unused and will be removed from module mcs_top_complete.
+WARNING: [Synth 8-3332] Sequential element (video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_mux_sel_a_pos_1__7) is unused and will be removed from module mcs_top_complete.
+WARNING: [Synth 8-3332] Sequential element (video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_mux_sel_a_pos_1__8) is unused and will be removed from module mcs_top_complete.
+WARNING: [Synth 8-3332] Sequential element (video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_mux_sel_a_pos_1__9) is unused and will be removed from module mcs_top_complete.
+WARNING: [Synth 8-3332] Sequential element (video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_mux_sel_a_pos_1__10) is unused and will be removed from module mcs_top_complete.
+WARNING: [Synth 8-3332] Sequential element (video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_mux_sel_a_pos_1__11) is unused and will be removed from module mcs_top_complete.
+WARNING: [Synth 8-3332] Sequential element (video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_mux_sel_a_pos_1__12) is unused and will be removed from module mcs_top_complete.
+WARNING: [Synth 8-3332] Sequential element (video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_mux_sel_a_pos_1__13) is unused and will be removed from module mcs_top_complete.
+WARNING: [Synth 8-3332] Sequential element (video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_mux_sel_a_pos_1__14) is unused and will be removed from module mcs_top_complete.
+WARNING: [Synth 8-3332] Sequential element (video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_mux_sel_a_pos_1__15) is unused and will be removed from module mcs_top_complete.
+WARNING: [Synth 8-3332] Sequential element (video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_mux_sel_a_pos_1__16) is unused and will be removed from module mcs_top_complete.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:01:03 ; elapsed = 00:01:10 . Memory (MB): peak = 1684.262 ; gain = 855.344
+---------------------------------------------------------------------------------
+ Sort Area is  dial_src_unit/dy_cos_reg_reg_8 : 0 0 : 1379 2981 : Used 1 time 0
+ Sort Area is  dial_src_unit/dy_cos_reg_reg_8 : 0 1 : 1602 2981 : Used 1 time 0
+ Sort Area is  dial_src_unit/dx_cos_reg_reg_5 : 0 0 : 1379 2855 : Used 1 time 0
+ Sort Area is  dial_src_unit/dx_cos_reg_reg_5 : 0 1 : 1476 2855 : Used 1 time 0
+ Sort Area is  dial_src_unit/dx_sq_reg_reg_2 : 0 0 : 1076 2249 : Used 1 time 0
+ Sort Area is  dial_src_unit/dx_sq_reg_reg_2 : 0 1 : 1173 2249 : Used 1 time 0
+ Sort Area is  ddfs_unit/modu_0 : 0 0 : 1953 1953 : Used 1 time 0
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+ROM: Preliminary Mapping Report
++------------------+-------------------------------------+---------------+----------------+
+|Module Name       | RTL Object                          | Depth x Width | Implemented As | 
++------------------+-------------------------------------+---------------+----------------+
+|chu_ddfs_core     | p_0_out                             | 256x16        | LUT            | 
+|chu_vga_dial_core | dial_src_unit/trig_unit/cos_next    | 512x16        | LUT            | 
+|chu_vga_dial_core | dial_src_unit/trig_unit/sin_next    | 512x16        | LUT            | 
+|chu_vga_osd_core  | osd_src_unit/font_unit/data_reg_reg | 2048x8        | Block RAM      | 
++------------------+-------------------------------------+---------------+----------------+
+
+
+Block RAM: Preliminary Mapping Report (see note below)
++-----------------+------------------------------------------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name      | RTL Object                                                             | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++-----------------+------------------------------------------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|mcs_top_complete | video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg | 256 K x 9(READ_FIRST)  | W |   | 256 K x 9(WRITE_FIRST) |   | R | Port A and B     | 0      | 72     | 
+|mcs_top_complete | video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_64k_unit/ram_reg  | 64 K x 9(READ_FIRST)   | W |   | 64 K x 9(WRITE_FIRST)  |   | R | Port A and B     | 0      | 18     | 
+|mcs_top_complete | video_sys_unit/v3_ghost_unit/ghost_src_unit/ram_unit/ram_reg           | 1 K x 2(READ_FIRST)    | W |   | 1 K x 2(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|mcs_top_complete | video_sys_unit/v2_osd_unit/osd_src_unit/text_ram_unit/ram_reg          | 4 K x 8(READ_FIRST)    | W |   | 4 K x 8(WRITE_FIRST)   |   | R | Port A and B     | 0      | 1      | 
+|mcs_top_complete | video_sys_unit/v1_mouse_unit/mouse_src_unit/ram_unit/ram_reg           | 1 K x 12(READ_FIRST)   | W |   | 1 K x 12(WRITE_FIRST)  |   | R | Port A and B     | 1      | 0      | 
++-----------------+------------------------------------------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+Note: The table above is a preliminary report that shows the Block RAMs at the current stage of the synthesis flow. Some Block RAMs may be reimplemented as non Block RAM primitives later in the synthesis flow. Multiple instantiated Block RAMs are reported only once. 
+
+Distributed RAM: Preliminary Mapping Report (see note below)
++---------------------+---------------------------------------------+-----------+----------------------+--------------+
+|Module Name          | RTL Object                                  | Inference | Size (Depth x Width) | Primitives   | 
++---------------------+---------------------------------------------+-----------+----------------------+--------------+
+|mmio_unit/uart_slot1 | uart_unit/fifo_tx_unit/f_unit/array_reg_reg | Implied   | 256 x 8              | RAM64M x 12  | 
+|mmio_unit/uart_slot1 | uart_unit/fifo_rx_unit/f_unit/array_reg_reg | Implied   | 256 x 8              | RAM64M x 12  | 
+|mmio_unit/ps2_slot11 | ps2_unit/fifo_unit/f_unit/array_reg_reg     | Implied   | 256 x 8              | RAM64M x 12  | 
++---------------------+---------------------------------------------+-----------+----------------------+--------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+
+DSP: Preliminary Mapping Report (see note below. The ' indicates corresponding REG is set)
++------------------+--------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name       | DSP Mapping  | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++------------------+--------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|chu_ddfs_core     | A*B2         | 16     | 16     | -      | -      | 32     | 0    | 1    | -    | -    | -     | 0    | 0    | 
+|dial_src          | (A*B)'       | 12     | 12     | -      | -      | 24     | 0    | 0    | -    | -    | -     | 1    | 0    | 
+|dial_src          | PCIN+(A*B)'  | 12     | 12     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 1    | 0    | 
+|chu_vga_dial_core | (A2*B)'      | 16     | 12     | -      | -      | 28     | 1    | 0    | -    | -    | -     | 1    | 0    | 
+|chu_vga_dial_core | PCIN+(A2*B)' | 16     | 12     | -      | -      | 32     | 1    | 0    | -    | -    | -     | 1    | 0    | 
+|chu_vga_dial_core | (A2*B)'      | 16     | 12     | -      | -      | 28     | 1    | 0    | -    | -    | -     | 1    | 0    | 
+|chu_vga_dial_core | PCIN-(A2*B)' | 16     | 12     | -      | -      | 32     | 1    | 0    | -    | -    | -     | 1    | 0    | 
++------------------+--------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:01:15 ; elapsed = 00:01:23 . Memory (MB): peak = 1838.910 ; gain = 1009.992
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:01:18 ; elapsed = 00:01:26 . Memory (MB): peak = 1888.426 ; gain = 1059.508
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Final Mapping Report
++-----------------+------------------------------------------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name      | RTL Object                                                             | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++-----------------+------------------------------------------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|mcs_top_complete | video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg | 256 K x 9(READ_FIRST)  | W |   | 256 K x 9(WRITE_FIRST) |   | R | Port A and B     | 0      | 72     | 
+|mcs_top_complete | video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_64k_unit/ram_reg  | 64 K x 9(READ_FIRST)   | W |   | 64 K x 9(WRITE_FIRST)  |   | R | Port A and B     | 0      | 18     | 
+|mcs_top_complete | video_sys_unit/v3_ghost_unit/ghost_src_unit/ram_unit/ram_reg           | 1 K x 2(READ_FIRST)    | W |   | 1 K x 2(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|mcs_top_complete | video_sys_unit/v2_osd_unit/osd_src_unit/text_ram_unit/ram_reg          | 4 K x 8(READ_FIRST)    | W |   | 4 K x 8(WRITE_FIRST)   |   | R | Port A and B     | 0      | 1      | 
+|mcs_top_complete | video_sys_unit/v1_mouse_unit/mouse_src_unit/ram_unit/ram_reg           | 1 K x 12(READ_FIRST)   | W |   | 1 K x 12(WRITE_FIRST)  |   | R | Port A and B     | 1      | 0      | 
++-----------------+------------------------------------------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+
+Distributed RAM: Final Mapping Report
++---------------------+---------------------------------------------+-----------+----------------------+--------------+
+|Module Name          | RTL Object                                  | Inference | Size (Depth x Width) | Primitives   | 
++---------------------+---------------------------------------------+-----------+----------------------+--------------+
+|mmio_unit/uart_slot1 | uart_unit/fifo_tx_unit/f_unit/array_reg_reg | Implied   | 256 x 8              | RAM64M x 12  | 
+|mmio_unit/uart_slot1 | uart_unit/fifo_rx_unit/f_unit/array_reg_reg | Implied   | 256 x 8              | RAM64M x 12  | 
+|mmio_unit/ps2_slot11 | ps2_unit/fifo_unit/f_unit/array_reg_reg     | Implied   | 256 x 8              | RAM64M x 12  | 
++---------------------+---------------------------------------------+-----------+----------------------+--------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_1_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_1_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_1_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_1_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_1_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_1_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_1_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_1_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_1_8 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_3_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_3_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_3_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_3_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_3_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_3_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_3_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_3_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_3_8 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_5_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_5_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_5_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_5_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_5_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_5_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_5_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_5_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_5_8 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_7_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_7_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_7_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_7_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_7_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_7_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_7_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_7_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_256k_unit/ram_reg_7_8 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_64k_unit/ram_reg_1_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_64k_unit/ram_reg_1_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_64k_unit/ram_reg_1_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_64k_unit/ram_reg_1_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_64k_unit/ram_reg_1_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_64k_unit/ram_reg_1_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_64k_unit/ram_reg_1_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_64k_unit/ram_reg_1_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/buf_unit/frame_src_unit/vram_unit/ram_64k_unit/ram_reg_1_8 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/v3_ghost_unit/ghost_src_unit/ram_unit/ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/v2_osd_unit/osd_src_unit/text_ram_unit/ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance video_sys_unit/v2_osd_unit/osd_src_unit/font_unit/data_reg_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:01:21 ; elapsed = 00:01:29 . Memory (MB): peak = 1917.344 ; gain = 1088.426
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:01:28 ; elapsed = 00:01:36 . Memory (MB): peak = 2150.445 ; gain = 1321.527
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:01:28 ; elapsed = 00:01:36 . Memory (MB): peak = 2150.445 ; gain = 1321.527
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:01:29 ; elapsed = 00:01:37 . Memory (MB): peak = 2150.445 ; gain = 1321.527
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:01:29 ; elapsed = 00:01:37 . Memory (MB): peak = 2150.445 ; gain = 1321.527
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:01:29 ; elapsed = 00:01:37 . Memory (MB): peak = 2150.445 ; gain = 1321.527
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:01:29 ; elapsed = 00:01:37 . Memory (MB): peak = 2150.445 ; gain = 1321.527
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+DSP Final Report (the ' indicates corresponding REG is set)
++------------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name       | DSP Mapping    | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++------------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|chu_ddfs_core     | (A*B')'        | 30     | 18     | -      | -      | 32     | 0    | 1    | -    | -    | -     | 0    | 1    | 
+|dial_src          | (A*B)'         | 30     | 18     | -      | -      | 24     | 0    | 0    | -    | -    | -     | 0    | 1    | 
+|dial_src          | PCIN+(A*B)'    | 30     | 18     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 1    | 0    | 
+|chu_vga_dial_core | (A'*B)'        | 30     | 18     | -      | -      | 0      | 1    | 0    | -    | -    | -     | 0    | 1    | 
+|chu_vga_dial_core | PCIN+(A'*B)'   | 30     | 18     | -      | -      | 32     | 1    | 0    | -    | -    | -     | 1    | 0    | 
+|chu_vga_dial_core | (A'*B)'        | 30     | 18     | -      | -      | 0      | 1    | 0    | -    | -    | -     | 0    | 1    | 
+|chu_vga_dial_core | PCIN-((A'*B)') | 30     | 18     | -      | -      | 32     | 1    | 0    | -    | -    | -     | 1    | 0    | 
++------------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+
+Report BlackBoxes: 
++------+-----------------+----------+
+|      |BlackBox name    |Instances |
++------+-----------------+----------+
+|1     |mmcm_fpro        |         1|
+|2     |microblaze_mcs_0 |         1|
++------+-----------------+----------+
+
+Report Cell Usage: 
++------+---------------+------+
+|      |Cell           |Count |
++------+---------------+------+
+|1     |microblaze_mcs |     1|
+|2     |mmcm_fpro      |     1|
+|3     |CARRY4         |   187|
+|4     |DSP48E1        |     7|
+|9     |FIFO18E1       |     1|
+|10    |LUT1           |    53|
+|11    |LUT2           |   510|
+|12    |LUT3           |   245|
+|13    |LUT4           |   409|
+|14    |LUT5           |   295|
+|15    |LUT6           |   610|
+|16    |MUXF7          |   109|
+|17    |MUXF8          |    12|
+|18    |RAM64M         |    36|
+|19    |RAMB18E1       |     3|
+|22    |RAMB36E1       |    91|
+|25    |XADC           |     1|
+|26    |FDCE           |  1220|
+|27    |FDPE           |    50|
+|28    |FDRE           |   194|
+|29    |IBUF           |    32|
+|30    |IOBUF          |     3|
+|31    |OBUF           |    66|
+|32    |OBUFT          |     1|
++------+---------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:01:29 ; elapsed = 00:01:37 . Memory (MB): peak = 2150.445 ; gain = 1321.527
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 491 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:01:11 ; elapsed = 00:01:32 . Memory (MB): peak = 2150.445 ; gain = 1276.672
+Synthesis Optimization Complete : Time (s): cpu = 00:01:30 ; elapsed = 00:01:38 . Memory (MB): peak = 2150.445 ; gain = 1321.527
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.061 . Memory (MB): peak = 2155.641 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 450 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 2167.422 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 39 instances were transformed.
+  IOBUF => IOBUF (IBUF, OBUFT): 3 instances
+  RAM64M => RAM64M (RAMD64E(x4)): 36 instances
+
+Synth Design complete | Checksum: 14e37f58
+INFO: [Common 17-83] Releasing license: Vivado_Synthesis
+246 Infos, 175 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:01:37 ; elapsed = 00:01:51 . Memory (MB): peak = 2167.422 ; gain = 1538.805
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.014 . Memory (MB): peak = 2167.422 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Labratory/Final_Labratory.runs/synth_1/mcs_top_complete.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file mcs_top_complete_utilization_synth.rpt -pb mcs_top_complete_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Wed Dec  2 01:59:50 2026...

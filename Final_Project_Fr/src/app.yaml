@@ -1,0 +1,4 @@
+domain_path: C:/Users/mahaq/Desktop/012_Vitus_Compliance/Final_Project_Go_Crazy/Final_Firmwere/export/Final_Firmwere/sw/standalone_microblaze_I
+app_src_dir: C:\AMDDesignTools\2026.1\Vitis\data\embeddedsw\lib\sw_apps\empty_application
+template: empty_application
+lang: c
